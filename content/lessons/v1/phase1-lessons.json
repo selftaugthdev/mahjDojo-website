@@ -34,11 +34,11 @@
       ],
       "glossary": [{"term":"Suit","definition":"A numbered tile family: Dots, Bams or Craks."},{"term":"Honor tile","definition":"A Wind or Dragon tile, separate from the numbered suits."},{"term":"Natural tile","definition":"A tile that is not a Joker."},{"term":"Rank","definition":"The number one through nine on a suited tile."}],
       "faqs": [{"question":"Why does One Bam sometimes look like a bird?","answer":"Many sets use a bird illustration for One Bam. Designs differ, so use its position in the Bam family and the set’s labels as clues."},{"question":"Can a Joker replace any tile?","answer":"No. Joker use depends on the rules and grouping involved. Confirm the rule reference used by your table."}],
-      "previous": "/learn/how-to-play-american-mahjong", "next": "/learn/american-mahjms", "practice": "/train#tile-challenge"
+      "previous": "/learn/how-to-play-american-mahjong", "next": "/learn/american-mahjong-terms", "practice": "/train#tile-challenge"
     },
     {
-      "id": "american-mahjms",
-      "path": "/learn/american-mahjms",
+      "id": "american-mahjong-terms",
+      "path": "/learn/american-mahjong-terms",
       "title": "American Mahjong terms for your first table",
       "description": "Understand essential American Mahjong vocabulary including wall, rack, exposure, pung, kong, quint and call.",
       "directAnswer": "American Mahjong has a compact table vocabulary. A wall supplies face-down draws; a rack holds your tiles; a discard goes face-up in the center. A pung is three identical tiles, a kong is four, and a quint is five with permitted Joker use. An exposure is a grouping displayed openly after an allowed call or exchange.",
@@ -68,7 +68,7 @@
       ],
       "glossary": [{"term":"Charleston","definition":"The pre-play exchange of face-down tiles in American Mahjong."},{"term":"Blind pass","definition":"Passing an incoming tile onward without looking at it, only when the rules allow."},{"term":"Courtesy pass","definition":"An optional final exchange between opposite players under some rules."},{"term":"House rule","definition":"A local convention agreed by a private group rather than a universal rule."}],
       "faqs": [{"question":"Can I pass a Joker during the Charleston?","answer":"Under widely used American rules, no. Confirm this and all pass restrictions in the rule reference governing your game."},{"question":"Is the second Charleston always required?","answer":"No. Under widely used rules it is optional and may require agreement; specific stopping procedures depend on the ruleset."}],
-      "previous": "/learn/american-mahjms", "next": "/learn/first-mahjong-game", "practice": "/train/knowledge-quiz"
+      "previous": "/learn/american-mahjong-tiles", "next": "/learn/first-mahjong-game", "practice": "/train/knowledge-quiz"
     },
     {
       "id": "first-mahjong-game",

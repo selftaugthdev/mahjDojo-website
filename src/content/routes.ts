@@ -5,7 +5,7 @@ export const publicRoutes = [
   { path: "/learn", title: "Learn American Mahjong", group: "Learn", lastModified: "2026-12-04", priority: .9 },
   { path: "/learn/how-to-play-american-mahjong", title: "How to play American Mahjong", group: "Learn", lastModified: "2026-12-04", priority: .8 },
   { path: "/learn/american-mahjong-tiles", title: "American Mahjong tiles", group: "Learn", lastModified: "2026-12-04", priority: .8 },
-  { path: "/learn/american-mahjms", title: "American Mahjong terms", group: "Learn", lastModified: "2026-12-04", priority: .8 },
+  { path: "/learn/american-mahjong-terms", title: "American Mahjong terms", group: "Learn", lastModified: "2026-12-04", priority: .8 },
   { path: "/learn/charleston", title: "The Charleston", group: "Learn", lastModified: "2026-12-04", priority: .8 },
   { path: "/learn/first-mahjong-game", title: "Your first Mahjong game", group: "Learn", lastModified: "2026-12-04", priority: .8 },
   { path: "/train", title: "Train your Mahjong skills", group: "Practice", lastModified: "2026-12-04", priority: .8 },
