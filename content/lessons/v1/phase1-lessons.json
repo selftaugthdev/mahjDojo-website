@@ -1,0 +1,91 @@
+{
+  "contentVersion": "1.0.0",
+  "reviewedAt": "2026-12-04",
+  "lessons": [
+    {
+      "id": "how-to-play-american-mahjong",
+      "path": "/learn/how-to-play-american-mahjong",
+      "title": "How to play American Mahjong: a beginner overview",
+      "description": "Learn the basic flow of American Mahjong, from building the wall and the Charleston to drawing, discarding and declaring Mah Jongg.",
+      "directAnswer": "American Mahjong is usually a four-player tile game. Players begin with a dealt rack, exchange tiles during a passing phase called the Charleston, then take turns drawing and discarding. The aim is to complete a permitted 14-tile pattern under the rules your table follows. The current pattern reference and table conventions matter, so confirm them before play.",
+      "learn": ["The broad sequence of a game", "What happens on a normal turn", "Why table rules and the current pattern reference matter"],
+      "takeaways": ["The Charleston happens before ordinary drawing and discarding in common four-player American play.", "A normal turn adds a tile, then returns the rack to its usual size with a discard.", "Pattern and calling details depend on the ruleset and reference used at the table."],
+      "sections": [
+        {"heading": "The game in five stages", "body": "Players identify seats, build and break the wall, receive tiles, complete the Charleston, and then begin normal play. East starts normal play with one more tile and makes the opening discard. Play then continues around the table as players draw or, when permitted, call a discard and return one tile to the center."},
+        {"heading": "What you are trying to build", "body": "American Mahjong uses defined patterns rather than one universal combination. A player works toward a permitted 14-tile pattern using suits, honor tiles and, where allowed, jokers. MahjDojo does not reproduce an annual card; bring the authorized current reference used by your group."},
+        {"heading": "American Mahjong is a distinct variant", "body": "American Mahjong commonly uses racks, jokers, the Charleston and a changing pattern reference. Other Mahjong variants can use different tile counts, winning structures, scoring and turn conventions. Do not carry a rule from one variant into another without checking."}
+      ],
+      "glossary": [{"term":"Wall","definition":"The face-down tiles arranged for drawing."},{"term":"Rack","definition":"The holder used to organize a player’s concealed tiles and display exposures."},{"term":"East","definition":"The dealer or starting position for a hand."},{"term":"Mah Jongg","definition":"The declaration made when a player completes a permitted winning pattern."}],
+      "faqs": [{"question":"Do I need to memorize every rule before my first game?","answer":"No. Learn the turn rhythm and tile families first, keep the table’s rule reference nearby, and ask which conventions the group uses."},{"question":"Is every Mahjong game played this way?","answer":"No. This overview is for common four-player American Mahjong. Other variants differ substantially."}],
+      "previous": null, "next": "/learn/american-mahjong-tiles", "practice": "/train/knowledge-quiz"
+    },
+    {
+      "id": "american-mahjong-tiles",
+      "path": "/learn/american-mahjong-tiles",
+      "title": "American Mahjong tiles, clearly explained",
+      "description": "Meet the suits, Winds, Dragons, Flowers and Jokers in an American Mahjong set, with original visual examples.",
+      "directAnswer": "American Mahjong sets contain three numbered suits—Dots, Bams and Craks—plus Winds, Dragons, Flowers and Jokers. Suited tiles have ranks from one through nine. Winds and Dragons are honor tiles; Flowers and Jokers have special roles. Artwork varies by manufacturer, so learn the family cues and accessible names rather than memorizing one design.",
+      "learn": ["How to recognize the three suits", "Which tiles are honors", "Why Flowers and Jokers should not be treated like ordinary suited tiles"],
+      "takeaways": ["Dots, Bams and Craks are numbered suits.", "Winds and Dragons are honor tiles.", "Tile art varies, but the identity and family of each tile remain the useful learning anchors."],
+      "sections": [
+        {"heading":"The three numbered suits","body":"Dots use circular marks, Bams use bamboo-like marks, and Craks combine a rank cue with a character-style mark. Each suit runs from one to nine. The One Bam is often illustrated as a bird, so its appearance can differ more than other Bams."},
+        {"heading":"Winds, Dragons, Flowers and Jokers","body":"The four Winds are East, South, West and North. Dragons are commonly identified as Red, Green and White. Flowers are bonus or special tiles in many rule systems. Jokers can substitute only where the chosen rules permit; they are not unrestricted wild tiles."},
+        {"heading":"American sets and other variants","body":"American sets usually include racks and extra tiles such as Jokers. Sets made for other Mahjong variants may omit Jokers or include different bonus tiles. Check a set’s contents and the rules you plan to use before buying or playing."}
+      ],
+      "glossary": [{"term":"Suit","definition":"A numbered tile family: Dots, Bams or Craks."},{"term":"Honor tile","definition":"A Wind or Dragon tile, separate from the numbered suits."},{"term":"Natural tile","definition":"A tile that is not a Joker."},{"term":"Rank","definition":"The number one through nine on a suited tile."}],
+      "faqs": [{"question":"Why does One Bam sometimes look like a bird?","answer":"Many sets use a bird illustration for One Bam. Designs differ, so use its position in the Bam family and the set’s labels as clues."},{"question":"Can a Joker replace any tile?","answer":"No. Joker use depends on the rules and grouping involved. Confirm the rule reference used by your table."}],
+      "previous": "/learn/how-to-play-american-mahjong", "next": "/learn/american-mahjms", "practice": "/train#tile-challenge"
+    },
+    {
+      "id": "american-mahjms",
+      "path": "/learn/american-mahjms",
+      "title": "American Mahjong terms for your first table",
+      "description": "Understand essential American Mahjong vocabulary including wall, rack, exposure, pung, kong, quint and call.",
+      "directAnswer": "American Mahjong has a compact table vocabulary. A wall supplies face-down draws; a rack holds your tiles; a discard goes face-up in the center. A pung is three identical tiles, a kong is four, and a quint is five with permitted Joker use. An exposure is a grouping displayed openly after an allowed call or exchange.",
+      "learn": ["The words used for the table and turn flow", "Names for common identical-tile groupings", "How a call can make part of a rack visible"],
+      "takeaways": ["A draw comes from the wall; a discard goes to the center.", "Pung, kong and quint describe groups of identical tiles in increasing sizes.", "A group’s house or tournament rules decide how calls and exposures are handled."],
+      "sections": [
+        {"heading":"Words for the table","body":"Your concealed tiles sit on the sloped part of the rack. The wall is the supply of face-down tiles. The discard area is the shared center. An exposure is placed visibly on the flat top of the rack when the rules allow it."},
+        {"heading":"Words for groupings","body":"A pair contains two identical tiles, a pung three, a kong four and a quint five. These names describe shape, not whether that shape is useful for your chosen pattern. Runs used in some Mahjong variants are not automatically valid in American play."},
+        {"heading":"Words for actions","body":"To draw is to take the next available tile. To discard is to place and name an unwanted tile. To call is to claim a discard when the rules permit. Table procedures vary, so ask how quickly calls must be made and who resolves simultaneous claims."}
+      ],
+      "glossary": [{"term":"Exposure","definition":"A grouping displayed openly on the rack."},{"term":"Pung","definition":"Three identical tiles."},{"term":"Kong","definition":"Four identical tiles."},{"term":"Quint","definition":"Five identical tiles, normally requiring permitted Joker use."}],
+      "faqs": [{"question":"Does a pung mean three tiles from the same suit?","answer":"It means three identical tiles, not merely three tiles from one suit."},{"question":"Are runs standard in American Mahjong?","answer":"Do not assume so. American patterns follow the chosen reference; sequence-based rules from other variants do not transfer automatically."}],
+      "previous": "/learn/american-mahjong-tiles", "next": "/learn/charleston", "practice": "/train/knowledge-quiz"
+    },
+    {
+      "id": "charleston",
+      "path": "/learn/charleston",
+      "title": "What is the Charleston in American Mahjong?",
+      "description": "Learn what the Charleston is, why players pass tiles, and which details depend on the rules used at your table.",
+      "directAnswer": "The Charleston is a tile-passing phase used before normal play in common four-player American Mahjong. Players choose tiles to pass face-down in an agreed sequence, receiving the same number from another player. Its purpose is to reshape the starting rack before drawing and discarding begins. Exact passes, stopping rules and exceptions depend on the governing ruleset.",
+      "learn": ["The purpose of the Charleston", "The common first-pass sequence", "Which details must be confirmed at the table"],
+      "takeaways": ["The Charleston happens before ordinary turns.", "A common first sequence passes three tiles right, across and left.", "Later passes, blind passes, courtesy passes and exceptions are ruleset-dependent."],
+      "sections": [
+        {"heading":"A common beginner sequence","body":"In common four-player American play, the first Charleston moves three face-down tiles right, then across, then left. Do not pick up incoming tiles early if the table’s procedure requires simultaneous passing. Pause and ask before the first pass if you are unsure."},
+        {"heading":"Choose passes, not a final answer","body":"MahjDojo teaching advice: keep flexible tiles that support more than one plausible direction and pass tiles that contribute least. This is strategy advice, not a rule. The current pattern reference and the tiles you receive can change your direction quickly."},
+        {"heading":"Variant and table differences","body":"The first Charleston, an optional second Charleston, blind-pass conditions and a courtesy pass are governed by the selected ruleset. Reduced-player games and tournaments may differ. Confirm the source and house conventions before play rather than treating one group’s habit as universal."}
+      ],
+      "glossary": [{"term":"Charleston","definition":"The pre-play exchange of face-down tiles in American Mahjong."},{"term":"Blind pass","definition":"Passing an incoming tile onward without looking at it, only when the rules allow."},{"term":"Courtesy pass","definition":"An optional final exchange between opposite players under some rules."},{"term":"House rule","definition":"A local convention agreed by a private group rather than a universal rule."}],
+      "faqs": [{"question":"Can I pass a Joker during the Charleston?","answer":"Under widely used American rules, no. Confirm this and all pass restrictions in the rule reference governing your game."},{"question":"Is the second Charleston always required?","answer":"No. Under widely used rules it is optional and may require agreement; specific stopping procedures depend on the ruleset."}],
+      "previous": "/learn/american-mahjms", "next": "/learn/first-mahjong-game", "practice": "/train/knowledge-quiz"
+    },
+    {
+      "id": "first-mahjong-game",
+      "path": "/learn/first-mahjong-game",
+      "title": "Your first American Mahjong game: what to expect",
+      "description": "Prepare for your first American Mahjong table with a calm checklist for equipment, table conventions, turn flow and beginner etiquette.",
+      "directAnswer": "For a first American Mahjong game, bring or confirm access to the rules and current pattern reference used by the group. Ask how seats, the wall, the Charleston, calls and scoring will be handled. During play, keep your tile count visible to yourself, name discards clearly, and ask procedural questions before acting when you are uncertain.",
+      "learn": ["What to ask before the tiles are dealt", "A practical turn checklist", "How to handle unfamiliar table conventions"],
+      "takeaways": ["Confirm the ruleset and reference before play.", "Clear tile names and deliberate turns help the whole table.", "It is appropriate for a beginner to ask procedural questions."],
+      "sections": [
+        {"heading":"Before the first hand","body":"Confirm that the set has the needed tiles and racks, identify which rules or tournament procedures apply, and ask whether the group teaches during play. Keep the authorized current pattern reference available; MahjDojo does not reproduce it."},
+        {"heading":"A simple turn checklist","body":"Notice the tile count, draw from the correct place, reassess quietly, choose one discard, place it face-up and name it clearly. If another player calls, stop and let the table resolve the claim before anyone continues."},
+        {"heading":"Good beginner etiquette","body":"Questions are easiest before a pass or turn begins. Avoid touching a discard you do not intend to call. Give other players thinking time, and accept that home groups can use different conventions. In organized play, the published event rules and director decide disputes."}
+      ],
+      "glossary": [{"term":"Pattern reference","definition":"The authorized reference that identifies permitted winning patterns for the game being played."},{"term":"Call","definition":"A spoken claim for a discarded tile when the rules permit."},{"term":"Table rule","definition":"A local procedure agreed by the players."},{"term":"Dead hand","definition":"A hand that can no longer continue under the governing rules; rulings are ruleset-dependent."}],
+      "faqs": [{"question":"What should I say when I do not know the table’s procedure?","answer":"Ask before acting: “Which rule are we using here?” or “Where should I draw from?” is clear and respectful."},{"question":"Do I need my own set for a first game?","answer":"Usually not if the host or venue supplies one, but confirm ahead of time along with racks and the required pattern reference."}],
+      "previous": "/learn/charleston", "next": null, "practice": "/train/knowledge-quiz"
+    }
+  ]
+}

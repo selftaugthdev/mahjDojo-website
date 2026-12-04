@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mahjdojo.com/schemas/lesson/v1.json",
+  "title": "MahjDojo Lesson",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "contentVersion", "rulesetId", "title", "summary", "skillCategoryIds", "sections", "status"],
+  "properties": {
+    "id": { "type": "string" }, "contentVersion": { "type": "string" }, "rulesetId": { "type": "string" },
+    "title": { "type": "string" }, "summary": { "type": "string" }, "skillCategoryIds": { "type": "array", "items": { "type": "string" } },
+    "sections": { "type": "array", "items": { "type": "object", "required": ["id", "kind", "body"], "properties": { "id": { "type": "string" }, "kind": { "enum": ["prose", "example", "exercise", "callout"] }, "body": { "type": "string" } } },
+    "status": { "enum": ["draft", "rule-verified", "reviewed", "published", "archived"] }
+  }
+}

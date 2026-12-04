@@ -1,0 +1,12 @@
+{
+  "id": "beginner-knowledge",
+  "contentVersion": "1.0.0",
+  "title": "Beginner knowledge check",
+  "questions": [
+    {"id":"tile-families","topic":"tiles","question":"Which three families are the numbered suits in American Mahjong?","choices":["Dots, Bams and Craks","Winds, Dragons and Flowers","Pairs, pungs and kongs"],"correctAnswer":"Dots, Bams and Craks","explanation":"Dots, Bams and Craks each run from one through nine.","lessonPath":"/learn/american-mahjong-tiles"},
+    {"id":"charleston-timing","topic":"game-flow","question":"When does the Charleston usually happen in a four-player American game?","choices":["Before normal drawing and discarding","After someone declares Mah Jongg","Only after the wall is empty"],"correctAnswer":"Before normal drawing and discarding","explanation":"The Charleston reshapes starting racks before ordinary turns begin.","lessonPath":"/learn/charleston"},
+    {"id":"pung","topic":"vocabulary","question":"What is a pung?","choices":["Three identical tiles","Four tiles from one suit","Any three consecutive ranks"],"correctAnswer":"Three identical tiles","explanation":"A pung is three identical tiles. It does not mean any three tiles from one suit.","lessonPath":"/learn/american-mahjms"},
+    {"id":"variant","topic":"rules","question":"What should you do when a table convention is unfamiliar?","choices":["Confirm the governing rules before acting","Assume every Mahjong variant uses the same rule","Use the rule from the last group you played with"],"correctAnswer":"Confirm the governing rules before acting","explanation":"House, league and tournament procedures can differ, so the active ruleset controls.","lessonPath":"/learn/first-mahjong-game"},
+    {"id":"turn","topic":"game-flow","question":"What normally follows a draw during an uninterrupted turn?","choices":["A discard","A new Charleston","Rebuilding the wall"],"correctAnswer":"A discard","explanation":"A normal turn adds one tile, then a discard returns the rack to its usual count.","lessonPath":"/learn/how-to-play-american-mahjong"}
+  ]
+}

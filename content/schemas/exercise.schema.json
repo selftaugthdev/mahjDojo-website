@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mahjdojo.com/schemas/exercise/v1.json",
+  "title": "MahjDojo Exercise",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "rulesetId", "contentVersion", "type", "skillCategory", "difficulty", "question", "choices", "evaluation", "explanation", "estimatedDurationSeconds"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+    "rulesetId": { "type": "string" },
+    "contentVersion": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+    "type": { "enum": ["multiple-choice", "identify-tile", "select-multiple-tiles", "match-tiles", "drag-and-drop", "arrange-tiles", "rule-knowledge", "scenario-decision", "hand-building"] },
+    "skillCategory": { "type": "string" },
+    "difficulty": { "enum": ["beginner", "intermediate", "advanced"] },
+    "question": { "type": "string", "minLength": 1 },
+    "promptAssetId": { "type": "string" },
+    "choices": { "type": "array", "minItems": 2, "items": { "type": "object", "required": ["id", "label"], "properties": { "id": { "type": "string" }, "label": { "type": "string" } } } },
+    "evaluation": { "type": "object", "required": ["mode", "acceptableAnswerIds"], "properties": { "mode": { "enum": ["exact", "any-acceptable", "set-equality", "ordered"] }, "acceptableAnswerIds": { "type": "array", "minItems": 1, "items": { "type": "string" } } } },
+    "explanation": { "type": "string", "minLength": 1 },
+    "estimatedDurationSeconds": { "type": "integer", "minimum": 5 }
+  }
+}

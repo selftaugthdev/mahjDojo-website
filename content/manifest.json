@@ -1,0 +1,7 @@
+{
+  "specificationVersion": "1.0.0",
+  "contentRelease": "2026.12.0-phase0",
+  "defaultLocale": "en-US",
+  "rulesets": [{ "id": "american-mahjong", "version": "0.1.0", "status": "educational-preview", "officialAnnualCardContentEnabled": false }],
+  "providers": [{ "id": "mahjdojo-original", "name": "MahjDojo Original Education", "licenseStatus": "owned" }]
+}

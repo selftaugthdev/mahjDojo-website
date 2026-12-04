@@ -1,0 +1,8 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { Breadcrumbs } from "@/components/breadcrumbs";
+import { SiteShell } from "@/components/site-shell";
+import { TileRecognitionPreview } from "@/components/tile-recognition-preview";
+
+export const metadata: Metadata = { title: "Train your American Mahjong skills", description: "Practice American Mahjong tile recognition and check beginner knowledge with free, ungated learning tools.", alternates: { canonical: "/train" } };
+export default function TrainPage() { return <SiteShell><header className="page-hero compact"><div className="container lesson-measure"><Breadcrumbs items={[{label:"Home",href:"/"},{label:"Train"}]} /><p className="eyebrow">Free practice</p><h1>Build confidence by doing.</h1><p className="page-intro">Short exercises focus on one beginner skill, explain every answer and require no account.</p></div></header><section className="section training-section" id="tile-challenge"><div className="container narrow-heading"><p className="eyebrow">Tile recognition</p><h2>One tile at a time.</h2><p>Complete all three questions with touch or keyboard. Each answer includes a visual clue.</p></div><div className="container"><TileRecognitionPreview /></div></section><section className="section"><div className="container feature-callout"><div><p className="eyebrow">Knowledge quiz</p><h2>Check what you understand.</h2><p>Five questions cover tiles, vocabulary, game flow and table conventions. The result recommends lessons by topic; it is not a certification.</p></div><Link className="button button--primary" href="/train/knowledge-quiz">Take the knowledge quiz</Link></div></section></SiteShell>; }

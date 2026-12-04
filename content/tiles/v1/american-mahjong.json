@@ -1,0 +1,8 @@
+{
+  "contentVersion": "1.0.0",
+  "tiles": [
+    { "id": "am-dot-5", "rulesetIds": ["american-mahjong"], "family": "dots", "rank": 5, "name": "Five Dots", "accessibleLabel": "Five Dots tile", "artwork": { "format": "svg", "path": "tiles/am-dot-5.svg" } },
+    { "id": "am-bam-3", "rulesetIds": ["american-mahjong"], "family": "bams", "rank": 3, "name": "Three Bams", "accessibleLabel": "Three Bams tile", "artwork": { "format": "svg", "path": "tiles/am-bam-3.svg" } },
+    { "id": "am-wind-east", "rulesetIds": ["american-mahjong"], "family": "winds", "name": "East Wind", "accessibleLabel": "East Wind tile", "artwork": { "format": "svg", "path": "tiles/am-wind-east.svg" } }
+  ]
+}

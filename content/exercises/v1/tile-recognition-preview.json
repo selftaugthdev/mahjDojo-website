@@ -1,0 +1,17 @@
+{
+  "contentVersion": "1.0.0",
+  "exercises": [{
+    "id": "tr-preview-001",
+    "rulesetId": "american-mahjong",
+    "contentVersion": "1.0.0",
+    "type": "identify-tile",
+    "skillCategory": "tile-recognition",
+    "difficulty": "beginner",
+    "question": "Which tile family is this?",
+    "promptAssetId": "am-dot-5",
+    "choices": [{ "id": "dots", "label": "Dots" }, { "id": "bams", "label": "Bams" }, { "id": "craks", "label": "Craks" }],
+    "evaluation": { "mode": "exact", "acceptableAnswerIds": ["dots"] },
+    "explanation": "Circular pips identify the Dots suit. Count the circles to find the rank: this is Five Dots.",
+    "estimatedDurationSeconds": 20
+  }]
+}

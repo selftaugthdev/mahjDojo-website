@@ -1,0 +1,8 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { Breadcrumbs } from "@/components/breadcrumbs";
+import { SiteShell } from "@/components/site-shell";
+import { lessons } from "@/content/lessons";
+
+export const metadata: Metadata = { title: "Learn American Mahjong: beginner lessons", description: "Follow a calm, five-lesson introduction to American Mahjong, from the basic game flow and tiles to the Charleston and your first table.", alternates: { canonical: "/learn" } };
+export default function LearnPage() { return <SiteShell><header className="page-hero"><div className="container lesson-measure"><Breadcrumbs items={[{label:"Home",href:"/"},{label:"Learn"}]} /><p className="eyebrow">Beginner learning hub</p><h1>Learn American Mahjong, one clear idea at a time.</h1><p className="page-intro">Start with the shape of the game, then meet the tiles, learn the table language, understand the Charleston and prepare for your first game. Every lesson works without an account.</p></div></header><section className="section"><div className="container sequence-list"><ol>{lessons.map((lesson, index) => <li key={lesson.id}><span>{String(index + 1).padStart(2,"0")}</span><div><h2><Link href={lesson.path}>{lesson.title}</Link></h2><p>{lesson.description}</p></div><Link className="button button--small button--primary" href={lesson.path}>{index === 0 ? "Start here" : "Read lesson"}</Link></li>)}</ol><aside className="callout"><h2>Practice as you go</h2><p>Use the tile challenge after lesson two, then take the knowledge quiz for topic-level feedback.</p><Link href="/train">Explore free practice tools</Link></aside></div></section></SiteShell>; }
